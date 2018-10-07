@@ -2,7 +2,7 @@ Welcome to the terminal-title-change wiki!
 
 ## Homebrew notes
 
-There are 3 ways to distribute.
+There are 3 ways to distribute python console program to Homebrew.
 
 1. pure python: 
 
@@ -53,3 +53,18 @@ ctypes.windll.kernel32.SetConsoleTitleW("My New Title")
 will work. 
 
 But saving the script to a file (e.g. `title.py`), `python title.py` does not change the current title. it is similar to Ubuntu `$PS1` issue. It seems that the python interpreter process cannot modify system (process) setting. 
+
+## Some unix terminal programs
+
+### Interesting Homebrew formula 
+
+Homebrew: 
+1. Open terminal in specified directory (and optionally run command)
+https://github.com/liyanage/macosx-shell-scripts/blob/master/term
+
+2. `brew install xtitle`
+
+PyPI:
+1. Opens a new OS X Terminal window in the current directory and runs
+an optional command in it.
+https://github.com/bartTC/tab 

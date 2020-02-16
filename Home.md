@@ -52,7 +52,11 @@ ctypes.windll.kernel32.SetConsoleTitleW("My New Title")
 ```
 will work. 
 
-But saving the script to a file (e.g. `title.py`), `python title.py` does not change the current title. it is similar to Ubuntu `$PS1` issue. It seems that the python interpreter process cannot modify system (process) setting. 
+But saving the script to a file (e.g. `title.py`), `python title.py` does not change the current title. it is similar to Ubuntu `$PS1` issue. 
+
+## ubuntu issue
+
+Since Ubuntu 16.04, escape sequence used is invalid due to $PS1 environment variable. Python interpreter process can not modify it (a kind of system process setting). So the only way is to change $PS1 in ~/.bashrc.
 
 ## Some unix terminal programs
 
